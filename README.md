@@ -5,7 +5,7 @@
   <img
     src="https://raw.githubusercontent.com/saja-abo-hassn/saja-abo-hassn/main/profile-header-elegant.gif"
     width="100%"
-    alt="Saja Abu Hasan"
+    alt="Saja Abu Hasan - Full Stack Developer"
   />
 </p>
 
@@ -15,13 +15,15 @@
 <tr>
 <td width="65%" valign="middle">
 
-<h1>Hi, I'm Saja!</h1>
+<h1>Hi, I'm Saja! 👋</h1>
 
-<h3>Frontend & full stack Developer | React · Next.js · TypeScript . node.js</h3>
+<h3>Full-Stack Developer | React · Next.js · TypeScript · Node.js</h3>
 
 <p>
-Passionate about building clean, responsive, and user-friendly web experiences.
-I enjoy turning ideas into meaningful digital products.
+I'm a passionate Full-Stack Developer who enjoys building modern,
+scalable, and user-friendly web applications. I work across both
+frontend and backend development, transforming ideas into complete
+digital experiences through clean code and thoughtful design.
 </p>
 
 <p>
@@ -38,12 +40,13 @@ I enjoy turning ideas into meaningful digital products.
 
 <h2>About Me</h2>
 
-- Frontend Developer passionate about modern web applications.
-- Working with React.js, Next.js, JavaScript and TypeScript.
-- Focused on clean UI, accessibility and responsive design.
-- Building real-world projects and reusable components.
-- Exploring AI-powered development tools and workflows.
-- Currently learning Node.js and backend development.
+- Full-Stack Developer passionate about building complete web applications.
+- Experienced in modern frontend development using React.js and Next.js.
+- Working with JavaScript, TypeScript, and Node.js.
+- Interested in backend development and building scalable applications.
+- Focused on clean code, responsive design, and great user experiences.
+- Enjoy exploring AI-powered development tools and automation.
+- Always learning, improving, and turning ideas into real-world projects.
 
 </td>
 
@@ -63,15 +66,16 @@ alt="Saja AI Assistant"
 
 <!-- ================= PROJECTS ================= -->
 
-<h2 align="center">Featured Projects</h2>
+<h2 align="center"> Featured Projects</h2>
 
 <table width="100%">
 <tr>
+
 <td width="25%" align="center" valign="top">
 
 <h3>UniMate</h3>
 
-<p>University academic companion for students.</p>
+<p>University academic companion designed to help students manage their academic journey.</p>
 
 <a href="https://github.com/saja-abo-hassn/UniMeta">
 <img src="https://img.shields.io/badge/View_Repository-8E68B0?style=for-the-badge&logo=github&logoColor=white"/>
@@ -83,7 +87,7 @@ alt="Saja AI Assistant"
 
 <h3>Task Store</h3>
 
-<p>A complete e-commerce platform.</p>
+<p>A modern e-commerce platform with a user-friendly shopping experience.</p>
 
 <a href="https://ecommretec.netlify.app/">
 <img src="https://img.shields.io/badge/Live_Demo-B58AD2?style=for-the-badge&logo=netlify&logoColor=white"/>
@@ -95,7 +99,7 @@ alt="Saja AI Assistant"
 
 <h3>Gaza Bridge</h3>
 
-<p>A website project for Gaza Bridge.</p>
+<p>A website project focused on creating a digital presence for Gaza Bridge.</p>
 
 <a href="https://gazabridge.netlify.app/">
 <img src="https://img.shields.io/badge/Live_Demo-8E68B0?style=for-the-badge&logo=netlify&logoColor=white"/>
@@ -107,11 +111,12 @@ alt="Saja AI Assistant"
 
 <h3>Aresto</h3>
 
-<p>A company website currently in development.</p>
+<p>A professional company website currently under development.</p>
 
 <img src="https://img.shields.io/badge/Coming_Soon-D9B4C7?style=for-the-badge"/>
 
 </td>
+
 </tr>
 </table>
 
@@ -119,7 +124,7 @@ alt="Saja AI Assistant"
 
 <!-- ================= TECH STACK ================= -->
 
-<h2>Tech Stack</h2>
+<h2 align="center"> Tech Stack & Skills</h2>
 
 <h3>Frontend Development</h3>
 
@@ -132,10 +137,17 @@ alt="Saja AI Assistant"
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 </p>
 
+<h3>Backend Development</h3>
+
+<p>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Backend_Development-6E4A8E?style=for-the-badge"/>
+</p>
+
 <h3>Styling & UI</h3>
 
 <p>
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
 <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
 <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white"/>
 <img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white"/>
@@ -158,7 +170,7 @@ alt="Saja AI Assistant"
 
 <!-- ================= AI TOOLS ================= -->
 
-<h2 align="center">AI Tools & Automation</h2>
+<h2 align="center"> AI Tools & Automation</h2>
 
 <p align="center">
 <img src="https://img.shields.io/badge/OpenAI-8B72A8?style=for-the-badge&logo=openai&logoColor=white"/>
@@ -174,20 +186,9 @@ alt="Saja AI Assistant"
 
 ---
 
-<!-- ================= LEARNING ================= -->
-
-<h2 align="center">Currently Learning</h2>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Backend_Development-6E4A8E?style=for-the-badge"/>
-</p>
-
----
-
 <!-- ================= GITHUB ANALYTICS ================= -->
 
-<h2 align="center">GitHub Analytics</h2>
+<h2 align="center"> GitHub Analytics</h2>
 
 <p align="center">
 <img src="https://img.shields.io/github/followers/saja-abo-hassn?style=for-the-badge&label=Followers&color=8B72A8"/>
@@ -204,15 +205,15 @@ width="85%"
 
 ---
 
-<!-- ================= ONE SNAKE ONLY ================= -->
+<!-- ================= CONTRIBUTIONS ================= -->
 
-<h2 align="center">Contribution Activity</h2>
+<h2 align="center">🐍 Contribution Activity</h2>
 
 <p align="center">
 <img
-src="https://raw.githubusercontent.com/saja-abo-hassn/saja-abo-hassan/output/github-snake.svg"
+src="https://raw.githubusercontent.com/saja-abo-hassn/saja-abo-hassn/output/github-snake.svg"
 width="100%"
-alt="Purple Contribution Snake"
+alt="GitHub Contribution Snake"
 />
 </p>
 
@@ -220,11 +221,12 @@ alt="Purple Contribution Snake"
 
 <!-- ================= FOOTER ================= -->
 
+<h2 align="center">✨ Let's Build Something Amazing Together!</h2>
+
 <p align="center">
-<strong>Building meaningful digital experiences.</strong>
+<strong>Turning ideas into complete digital experiences.</strong>
 </p>
 
 <p align="center">
-Made with care from Palestine.
+Made with ❤️ from Palestine 🇵🇸
 </p>
-
