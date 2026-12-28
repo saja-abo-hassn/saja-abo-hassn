@@ -2,11 +2,11 @@
 <!-- ================= HEADER ================= -->
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/saja-abo-hassn/saja-abo-hassn/main/profile-header-elegant.gif"
-    width="100%"
-    alt="Saja Abu Hasan - Full Stack Developer"
-  />
+ <img
+  src="https://raw.githubusercontent.com/saja-abo-hassn/saja-abo-hassn/main/profile-header-fullstack.png"
+  width="100%"
+  alt="Saja Abu Hasan - Full Stack Developer"
+/>
 </p>
 
 <!-- ================= INTRO ================= -->
