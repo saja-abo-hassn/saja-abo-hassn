@@ -17,7 +17,7 @@
 
 <h1>Hi, I'm Saja!</h1>
 
-<h3>Frontend Developer | React · Next.js · TypeScript</h3>
+<h3>Frontend & full stack Developer | React · Next.js · TypeScript . node.js</h3>
 
 <p>
 Passionate about building clean, responsive, and user-friendly web experiences.
