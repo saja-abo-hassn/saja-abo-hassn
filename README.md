@@ -15,7 +15,7 @@
 <tr>
 <td width="65%" valign="middle">
 
-<h1>Hi, I'm Saja! 👋</h1>
+<h1>Hi, I'm Saja! </h1>
 
 <h3>Full-Stack Developer | React · Next.js · TypeScript · Node.js</h3>
 
